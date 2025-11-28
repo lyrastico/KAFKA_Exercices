@@ -1,0 +1,1 @@
+{"city": "Paris", "country": "France", "event_time": "2025-11-27T19:25:48", "variable": "temperature", "observed_value": 50.0, "expected_value": 11.206711409395966, "anomaly_type": "temp_anomaly", "temperature": 50.0, "windspeed": 5.0, "heat_alert_level": "level_2", "wind_alert_level": "level_0", "year": 2025, "month": 11}
